@@ -8,12 +8,13 @@ Entry for the [Save the Oversalted Soup](https://make.fun/bounty/u-gentle-badger
 
 ## Why this plan wins
 
-- **It really cuts the salt:** 500 ml is ladled out for stock, then 750 ml hot water and 150 g rinsed white rice go in — the same salt spread through far more food, no potato-myth hand-waving.
-- **Easy under stress:** 4 numbered steps with exact amounts and times (12-minute simmer, 2-minute rest), plain English, ordinary staples only.
-- **Wastes the least:** the ladled-out soup is frozen as stock, not thrown away; the pot is rescued, not replaced.
-- **One honest why-line:** dilution plus unsalted bulk, with lemon, sugar, and cream or olive oil softening how salty each spoonful tastes.
+- **It really cuts the salt:** 750 ml of soup comes out and 750 ml of boiling water goes in — a quarter of the pot swapped, not a splash and a hope. No potato-myth hand-waving; the dilution does the work.
+- **Bulk that beats the clock:** 200 g of potato in 1 cm cubes plus 150 g of frozen peas are tender in a 10-minute simmer and soak up seasoned liquid as they cook. The kettle goes on first, so no minute is wasted waiting for water.
+- **Wastes the least:** the ladled-out soup is chilled or frozen as stock for another day. The pot is rescued, not replaced, and nothing is thrown away.
+- **Easy under stress:** 4 numbered steps, exact amounts and times, ordinary staples only, and a taste-and-adjust step before serving.
+- **One honest why-line:** dilution plus unsalted bulk, with lemon or vinegar, sugar, and olive oil or cream softening how salty each spoonful tastes.
 
-The plan is 110 words and 593 characters, inside the 120-word and 780-character limits.
+The plan is 114 words and 606 characters, inside the 120-word and 780-character limits. `main.py` checks both caps itself before writing, so an over-limit plan fails loudly instead of shipping.
 
 ## Run it
 
